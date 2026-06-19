@@ -199,7 +199,5 @@ pip install pandas numpy plotly dash scipy ipywidgets reportlab
 ## Notes
 
 - Reference genome is unpublished — data files are excluded from this repository
-- All individuals are *Reticulitermes lucifugus* or *corsicus* (treated as conspecific in some analyses)
+- All current (June 2026) individuals are *Reticulitermes lucifugus* or *corsicus* (treated as conspecific in some analyses)
 - Mean sequencing depth is ~5x — ANGSD and PCAngsd are specifically designed for low-depth data and use genotype likelihoods rather than hard genotype calls
-- Scaffold 21 HWE file is corrupted and excluded from F statistic analyses
-- Individual LB8 is flagged as a potential mislabeling (clusters with *corsicus* despite *lucifugus* label)
